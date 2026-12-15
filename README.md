@@ -37,4 +37,5 @@ Developed as part of Computer Science studies at Middle East College, Oman.
 ![CNN Results](screenshots/screenshots/screenshots/IMG_0156.jpeg)
 ![VGG16 Results](screenshots/screenshots/screenshots/IMG_0157.jpeg)
 ![Project Results](screenshots/screenshots/screenshots/IMG_0158.jpeg)
+![Additional Project Results](screenshots/screenshots/screenshots/IMG_0160.jpeg)
 ![Model Comparison](screenshots/screenshots/screenshots/IMG_0159.jpeg)
