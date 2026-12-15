@@ -34,4 +34,4 @@ Model performance is evaluated using:
 ## Academic Project
 Developed as part of Computer Science studies at Middle East College, Oman.
 ## Project Screenshots
-![CNN Results](screenshots/screenshots/screenshots.jpeg)
+![CNN Results](screenshots/screenshots/IMG_0156.jpeg)
